@@ -1,0 +1,7 @@
+{
+  "name": "perfect-claude-meter",
+  "version": "0.4.0",
+  "description": "Status line entry: what share of this session's whole bill the prompt cache saved, context size and the price of the next request.",
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}
