@@ -1,0 +1,18 @@
+{
+  "name": "perfect-claude",
+  "owner": {
+    "name": "perfect-claude"
+  },
+  "plugins": [
+    {
+      "name": "perfect-claude",
+      "source": "./plugin",
+      "description": "Token and cost discipline for Claude Code: fewer and cheaper requests, Haiku scout, usage report, parked tasks, shortened logs of passing tests."
+    },
+    {
+      "name": "perfect-claude-meter",
+      "source": "./meter",
+      "description": "Status line entry for the Claude desktop app and recent CLI builds: context size, price of the next request, price of a return after the cache expires."
+    }
+  ]
+}
