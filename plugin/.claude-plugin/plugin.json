@@ -1,0 +1,12 @@
+{
+  "name": "perfect-claude",
+  "version": "0.2.2",
+  "description": "Token and cost discipline for Claude Code: fewer and cheaper requests, Haiku scout, usage report, parked tasks, shortened logs of passing tests.",
+  "license": "MIT",
+  "keywords": [
+    "tokens",
+    "cost",
+    "prompt-cache",
+    "context"
+  ]
+}
